@@ -1,5 +1,8 @@
 # BananaPi R2 — MediaTek MT7623N
 
+<img width="800" height="600" alt="IMG_20260823_085003" src="https://github.com/user-attachments/assets/e4889bf4-8cd4-4273-9c6e-98f11e9cf931" />
+
+
 FreeBSD 16.0-CURRENT, ARM platform bringup. Active.
 
 ## Identification
