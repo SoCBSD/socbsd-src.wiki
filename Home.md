@@ -38,8 +38,3 @@ Index page. Each board has its own page with bringup status, boot procedure and 
 - [Bringup stages](Bringup-Stages) — the shared 1–12 axis and the meaning of `WIP` / `HACK` / `OK` / `UP`
 - [Board page template](Board-Template) — copy this when adding a new board
 
-## Adding a board
-
-1. Copy [Board-Template](Board-Template) to `<SoC>-<Board>.md`
-2. Add a row to the table for its architecture
-3. Add a link to `_Sidebar.md`
