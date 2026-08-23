@@ -15,7 +15,7 @@ Index page. Each board has its own page with bringup status, boot procedure and 
 
 | Board | SoC | Core | Status | Page |
 |---|---|---|---|---|
-| BananaPi R64 | MediaTek MT7622 | Cortex-A55 ×4 | Active bringup | [MT7622-BananaPi-R64](MT7622-BananaPi-R64) |
+| BananaPi R64 | MediaTek MT7622 | Cortex-A53 ×2 | Active bringup | [MT7622-BananaPi-R64](MT7622-BananaPi-R64) |
 | BananaPi R2 PRO | Rockchip RK3568 | Cortex-A55 ×4 | Active bringup  | [RK3568-BananaPi-R2-PRO](RK3568-BananaPi-R2-PRO) |
 | — | | | | |
 
