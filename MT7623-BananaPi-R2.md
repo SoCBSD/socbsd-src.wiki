@@ -10,7 +10,7 @@ FreeBSD 16.0-CURRENT, ARM platform bringup. Active.
 | Core | Cortex-A7, 4 cores |
 | Boot media | |
 | Console | UART |
-| Reference DTS | Linux `arch/arm/boot/dts/mediatek/` |
+| Reference DTS | FreeBSD `sys/contrib/device-tree/src/arm/mediatek/` |
 | Platform code | `mt7623_machdep.c`, `mt7623_mp.c` |
 
 ## Boot
@@ -23,7 +23,7 @@ Key fact for bringup: U-Boot on this platform **does not start the system counte
 
 | # | Stage | Status | Note |
 |---|---|---|---|
-| 1 | Documentation / TRM | OK | Linux DTS and drivers as reference |
+| 1 | Documentation / TRM | OK | Linux/FreeBSD DTS and drivers as reference |
 | 2 | Boot chain | OK | |
 | 3 | Early UART | OK | Tracing in `locore.S`, see [notes](#early-uart) |
 | 4 | Kernel entry, devmap, FDT | OK | Platform driver via FreeBSD devmap/FDT APIs |
