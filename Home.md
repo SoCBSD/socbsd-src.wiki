@@ -34,8 +34,3 @@ Index page. Each board has its own page with bringup status, boot procedure and 
 
 ---
 
-## Where things are
-
-- [Bringup stages](Bringup-Stages) — the shared 1–12 axis and the meaning of `WIP` / `HACK` / `OK` / `UP`
-- [Board page template](Board-Template) — copy this when adding a new board
-
